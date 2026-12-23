@@ -2,7 +2,7 @@
 
 Tohid Atashbar. Version 1.0, 23 December 2026. Not yet peer reviewed.
 
-DOI: to be added after the first release
+DOI (all versions): [10.5281/zenodo.25574584](https://doi.org/10.5281/zenodo.25574584). Version 1.0: [10.5281/zenodo.25574585](https://doi.org/10.5281/zenodo.25574585).
 
 This is ongoing work. For the most recent version, check https://github.com/tatashbar/unobservable-foundations-and-limits-of-macroeconomic-policy.
 
@@ -16,7 +16,7 @@ The Limits of Economic Policy — Research Series, Paper IX. The papers of the s
 - Paper VI: [The Limits of Market Stability: General Equilibrium and Optimal Price Adjustment under Information Delays](https://github.com/tatashbar/limits-of-market-stability), DOI 10.5281/zenodo.25400051
 - Paper VII: [The Limits of Mechanism Design: Communication Constraints, Payment Caps, and Welfare in Multi-Item Auctions](https://github.com/tatashbar/limits-of-mechanism-design), DOI 10.5281/zenodo.25400054
 - Paper VIII: [The Limits of AI and the Value of Human Judgment in Economic Policy](https://github.com/tatashbar/limits-of-ai-and-the-value-of-human-judgment), DOI 10.5281/zenodo.25435012
-- Paper IX (this repository): [The Unobservable Foundations and Limits of Macroeconomic Policy: Joint Identification of Natural Interest Rates, Potential Output, Fiscal Capacity, and Optimal Stabilization](https://github.com/tatashbar/unobservable-foundations-and-limits-of-macroeconomic-policy)
+- Paper IX (this repository): [The Unobservable Foundations and Limits of Macroeconomic Policy: Joint Identification of Natural Interest Rates, Potential Output, Fiscal Capacity, and Optimal Stabilization](https://github.com/tatashbar/unobservable-foundations-and-limits-of-macroeconomic-policy), DOI 10.5281/zenodo.25574584
 - Paper X: [The Distributional Foundations and Limits of Macroeconomic Policy: Household Heterogeneity, Wealth–Earnings Dependence, and Optimal Monetary and Fiscal Policy](https://github.com/tatashbar/distributional-foundations-and-limits-of-macroeconomic-policy)
 - Paper XI: [The Limits of Monetary Diagnosis: When the Gaps Are Unknown but the Policy Is Clear. Natural Interest Rates, Potential Output, and Fiscal Capacity under Debt-Service Feedback](https://github.com/tatashbar/limits-of-monetary-diagnosis)
 
@@ -57,4 +57,4 @@ Text and saved outputs: CC BY 4.0. Programs: MIT. See `LICENSE`.
 
 ## How to cite
 
-Atashbar, T. (2026). *The Unobservable Foundations and Limits of Macroeconomic Policy. Joint Identification of Natural Interest Rates, Potential Output, Fiscal Capacity, and Optimal Stabilization.* Version 1.0, 23 December 2026. https://github.com/tatashbar/unobservable-foundations-and-limits-of-macroeconomic-policy. See `CITATION.cff`.
+Atashbar, T. (2026). *The Unobservable Foundations and Limits of Macroeconomic Policy. Joint Identification of Natural Interest Rates, Potential Output, Fiscal Capacity, and Optimal Stabilization.* Version 1.0, 23 December 2026. https://doi.org/10.5281/zenodo.25574584 (all versions); https://github.com/tatashbar/unobservable-foundations-and-limits-of-macroeconomic-policy. See `CITATION.cff`.
