@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Unobservable Foundations and Limits of Macroeconomic Policy: Joint Identification of Natural Interest Rates, Potential Output, Fiscal Capacity, and Optimal Stabilization"
+authors:
+  - family-names: "Atashbar"
+    given-names: "Tohid"
+    orcid: "https://orcid.org/0009-0006-9907-2777"
+version: "1.0"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+repository-code: "https://github.com/tatashbar/unobservable-foundations-and-limits-of-macroeconomic-policy"
+abstract: "If a policymaker knew the exact probability law of everything that has happened in an economy, would this settle whether the interest rate is above its natural level, whether output is below potential, how much debt can be repaid, and which policy is best? We study the question in constructed economies, whose numbers are chosen and not estimated. In the first, two economies with the same history and preferences disagree about the signs of the rate gap and the output gap, the direction of small policy changes, and whether the same outlay can be financed. In the second, exact responses to small one-year changes of the interest rate and of government purchases are known as well. The best larger policy still raises both instruments in one economy and lowers both in the other; its size follows from a chosen feature of demand. For a choice without further data we compute the unique lottery that minimizes the largest regret. In the worst case over a family of smooth economies, no finite number of noisy small trials improves on it, although enough trials separate any fixed pair. For a class of models we count the measurements that a policy question needs. These are variants of known ideas on observational equivalence, extrapolation and decisions under ambiguity. Several proofs are computer-assisted and use interval arithmetic. The paper has not yet been peer reviewed."
+keywords:
+  - "macroeconomic identification"
+  - "natural interest rate"
+  - "potential output"
+  - "output gap"
+  - "fiscal capacity"
+  - "monetary policy"
+  - "fiscal policy"
+  - "observational equivalence"
+  - "policy counterfactuals"
+  - "minimax regret"
+  - "partial identification"
